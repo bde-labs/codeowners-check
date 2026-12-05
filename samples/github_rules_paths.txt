@@ -1,0 +1,6 @@
+apps/github/x
+apps/other/x
+docs/a.md
+docs/b/a.md
+x/apps/y
+src/app.py

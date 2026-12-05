@@ -1,0 +1,7 @@
+samples/github_rules.codeowners:5 unknown-owner warn: Unknown owner '@ghost-user': not found in roster
+apps/github/x owners=none rule=3
+apps/other/x owners=@octocat rule=2
+docs/a.md owners=@docs-team rule=4
+docs/b/a.md owners=none rule=none
+x/apps/y owners=@apps-team rule=1
+src/app.py owners=none rule=5

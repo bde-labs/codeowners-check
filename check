@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+export PYTHONDONTWRITEBYTECODE=1
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+if find . -type d -name __pycache__ -print | grep -q .; then
+    echo 'Unexpected bytecode cache' >&2
+    exit 1
+fi

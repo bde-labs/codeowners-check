@@ -1,0 +1,4 @@
+/.github/CODEOWNERS @admin
+/api/ @api-team
+/docs/ @docs-team
+/app/ @app-team

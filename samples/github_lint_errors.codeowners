@@ -1,0 +1,6 @@
+# Synthetic GitHub lint sample
+***/*.rb @dev-team
+* badowner
+!ignore.txt @dev-team
+docs/[a-z].md @dev-team
+\#notes.md @dev-team
