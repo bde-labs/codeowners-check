@@ -1,0 +1,7 @@
+docs/guide.md owners=none rule=3
+src/docs/a.md owners=none rule=3
+internal/README.md owners=@sec rule=4
+docs/internal/README.md owners=none rule=3
+build/x/y.o owners=@build rule=5
+build/y.o owners=@build rule=5
+pom.xml owners=@admin rule=1

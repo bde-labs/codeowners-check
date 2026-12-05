@@ -1,0 +1,6 @@
+samples/github_lint_errors.codeowners:0 shadowed-file warn: location docs is shadowed by higher-priority location(s): .github
+samples/github_lint_errors.codeowners:2 invalid-pattern error: pattern '***/*.rb' contains '***'; Did you mean **/*.rb?
+samples/github_lint_errors.codeowners:3 invalid-owner error: Invalid owner 'badowner': expected @user, @org/team, or email
+samples/github_lint_errors.codeowners:4 unsupported-negation warn: leading '!' negation in '!ignore.txt' does not work on GitHub (exact handling, skipped or literal, is undocumented; skipping line)
+samples/github_lint_errors.codeowners:5 unsupported-bracket warn: bracket character range in 'docs/[a-z].md' does not work on GitHub (exact handling, skipped or literal, is undocumented; skipping line)
+samples/github_lint_errors.codeowners:6 unsupported-hash-escape warn: escaped leading '\#' in '\\#notes.md' does not work on GitHub (exact handling, skipped or literal, is undocumented; skipping line)

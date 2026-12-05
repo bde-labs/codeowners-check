@@ -1,0 +1,5 @@
+samples/diff_new.codeowners:0 owner-change info: path api/server.py added=@sec-team removed=none
+samples/diff_new.codeowners:0 owner-loss error: path docs/readme.md lost all required owners (was @docs-team; now none)
+samples/diff_new.codeowners:0 owner-change info: path docs/readme.md added=none removed=@docs-team
+samples/diff_new.codeowners:0 owner-change info: path app/main.py added=@platform-team removed=@app-team
+samples/diff_new.codeowners:0 self-owner-dropped warn: .github/CODEOWNERS lost its required owner (was @admin; now none)
