@@ -1,0 +1,11 @@
+[Docs][2] @docs-team
+docs/
+docs/my\ guide.md @sec
+!docs/skip.md
+docs/skip.md @sec
+[Broken
+guides/ @@developer
+^[Optional] @opt-team
+notes/
+[Orphans]
+orphan.txt

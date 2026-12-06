@@ -1,0 +1,7 @@
+samples/gitlab_sections.codeowners:11 zero-usable-owners warn: entry 'orphan.txt' has zero usable owners (auto-approved on GitLab)
+docs/intro.md owners=@docs-team rule=2
+docs/my guide.md owners=@sec rule=3
+docs/skip.md owners=none rule=none
+guides/setup.md owners=@@developer rule=7
+notes/todo.md owners=none rule=none optional=@opt-team optional_rule=9
+orphan.txt owners=none rule=11

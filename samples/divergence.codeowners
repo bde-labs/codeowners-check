@@ -1,0 +1,6 @@
+* @admin
+[Docs] @docs-team
+docs/
+internal/README.md @sec
+/build/** @build
+!pom.xml
