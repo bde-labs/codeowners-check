@@ -1,0 +1,2 @@
+samples/divergence.codeowners:2 unsupported-bracket warn: bracket character range in '[Docs]' does not work on GitHub (exact handling, skipped or literal, is undocumented; skipping line)
+samples/divergence.codeowners:6 unsupported-negation warn: leading '!' negation in '!pom.xml' does not work on GitHub (exact handling, skipped or literal, is undocumented; skipping line)

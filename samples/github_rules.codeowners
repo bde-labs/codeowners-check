@@ -1,0 +1,5 @@
+apps/ @apps-team
+/apps/ @octocat
+/apps/github
+docs/* @docs-team
+*.py @ghost-user
