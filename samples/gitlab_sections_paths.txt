@@ -1,0 +1,6 @@
+docs/intro.md
+docs/my guide.md
+docs/skip.md
+guides/setup.md
+notes/todo.md
+orphan.txt

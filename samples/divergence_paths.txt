@@ -1,0 +1,7 @@
+docs/guide.md
+src/docs/a.md
+internal/README.md
+docs/internal/README.md
+build/x/y.o
+build/y.o
+pom.xml

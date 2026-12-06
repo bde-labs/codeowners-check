@@ -1,0 +1,2 @@
+samples/gitlab_sections.codeowners:6 unparsable-section error: unparsable section heading '[Broken'; ignoring heading so following entries join previous section
+samples/gitlab_sections.codeowners:11 zero-usable-owners warn: entry 'orphan.txt' has zero usable owners (auto-approved on GitLab)
